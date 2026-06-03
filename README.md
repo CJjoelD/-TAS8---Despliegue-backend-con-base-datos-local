@@ -138,7 +138,7 @@ La aplicación devolvió correctamente la lista de usuarios almacenados en Postg
 
 Figura 8-10. Respuesta del endpoint /users
 
-<img src="img/localhost.png>
+<img src="img/localhost.png">
 
 
 Paso 11. Acceder a pgAdmin
@@ -149,7 +149,7 @@ http://localhost:5050
 
 y se configuró la conexión con PostgreSQL.
 
-<img src="img/pgadmin.png>
+<img src="img/pgadmin.png">
 
 9. Resultados esperados
 
@@ -158,7 +158,7 @@ Al finalizar la práctica se obtuvo un entorno completamente funcional compuesto
 Además, se implementó la técnica Multi-Stage Build para optimizar la construcción de la imagen Docker, reduciendo su tamaño y mejorando el proceso de despliegue. Finalmente, se comprobó el funcionamiento de la aplicación mediante el endpoint /users, el cual devolvió exitosamente los registros almacenados en la base de datos PostgreSQL.
 
 
-<img src="img/imagenfinal.png>
+<img src="img/imagenfinal.png">
 
 10. Bibliografía
 
