@@ -21,16 +21,6 @@ Otro concepto importante es el uso de archivos .env, los cuales permiten almacen
 
 Finalmente, se utilizó la técnica Multi-Stage Build en Docker. Esta técnica divide la construcción de una imagen en varias etapas. En la primera etapa se compila la aplicación utilizando herramientas de desarrollo y en la segunda únicamente se copia el resultado final necesario para la ejecución. Esto permite reducir significativamente el tamaño de la imagen final, mejorar la seguridad y optimizar el despliegue.
 
-Figura 3-1. Arquitectura Docker Compose
-
-Insertar imagen aquí
-
-/images/arquitectura-docker-compose.png
-Figura 3-2. Flujo de Multi-Stage Build
-
-Insertar imagen aquí
-
-/images/multistage-build.png
 4. Conocimientos previos
 
 Para realizar esta práctica es necesario conocer los siguientes temas:
@@ -79,7 +69,6 @@ Cheat Sheet Linux.
 Paso 1. Clonar el repositorio
 git clone https://github.com/maguaman2/tendencias-mar22-security.git
 cd tendencias-mar22-security
-Figura 8-1. Clonación del repositorio
 
 <img src="img/figura8-1-clonacion.png" alt="figura8-1-clonacion" width="600"/>
 
