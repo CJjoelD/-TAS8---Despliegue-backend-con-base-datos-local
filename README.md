@@ -70,7 +70,7 @@ Paso 1. Clonar el repositorio
 git clone https://github.com/maguaman2/tendencias-mar22-security.git
 cd tendencias-mar22-security
 
-<img src="img/figura8-1-clonacion.png" alt="figura8-1-clonacion" width="600"/>
+<img src="img/clonacion.png" >
 
 Paso 2. Verificar la estructura del proyecto
 ls
